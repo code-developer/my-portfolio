@@ -18,7 +18,7 @@ export const projectsData = [
   {
     id: 2,
     title: 'Portfolio Website',
-    description: 'Personal  portfolio websitebuilt with React.',
+    description: 'Personal  portfolio website built with React.',
     longDesc:
       'A multi-page React portfolio showcasing projects, skills, and experience with dark mode support and responsive design.',
     tech: ['React', 'CSS', 'JavaScript','HTML','Node.js'],
